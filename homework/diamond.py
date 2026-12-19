@@ -5,7 +5,7 @@ if 'A' <= n <= 'Z' and len(n) == 1:
 
     # Upper half
     for i in range(row):
-        char = chr(ord('A') + i)  # ASCII 65 is 'A'
+        char = chr(ord('A') + i)
         spaces = " " * (row - i - 1)
         
         if i == 0:
@@ -16,7 +16,7 @@ if 'A' <= n <= 'Z' and len(n) == 1:
         
     # Lower half
     for i in range(row - 2, -1, -1):
-        char = chr(ord('A') + i)  # ASCII 65 is 'A'
+        char = chr(ord('A') + i)
         spaces = " " * (row - i - 1)
         
         if i == 0:
