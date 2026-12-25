@@ -5,10 +5,13 @@ def to_int(val):
         return None
 
 def count_minus(text):
-    num = [
-        to_int(element) for element in text.split() 
-        if to_int(element) is not None and to_int(element) < 0
-    ]
-    return len(num)
+    try:
+        num = [
+            element for element in text.split() 
+            if to_int(element) is not None and to_int(element) < 0
+        ]
+        return len(num)
+    except AttributeError:
+        return "Invalid"
 
 print(count_minus("-3 abc -4.5 -7"))

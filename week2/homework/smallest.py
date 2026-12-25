@@ -17,6 +17,5 @@ def min_number(text):
     except (AttributeError, ValueError, TypeError):
         return "Invalid"
 
-print(repr(min_number("1,2,3,5")))
 # 0 0 1 3 8 9
 # 0 1 0 3 8 9
